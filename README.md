@@ -3,13 +3,17 @@
 Dépôt F-Droid statique de l'application Android **SafeHabits**, généré avec
 [fdroidserver](https://gitlab.com/fdroid/fdroidserver) et publié via GitHub Pages.
 
+> **Nécessite Google Play Services** (authentification et synchronisation via Firebase) : ne
+> fonctionnera pas sur un appareil entièrement dégooglisé.
+
 ## Ajouter ce dépôt dans le client F-Droid
 
-Paramètres → Dépôts → Ajouter un dépôt :
+Dans F-Droid → **Paramètres → Dépôts → Ajouter un dépôt** (ou via QR code / lien), renseigner :
 
 - **URL** : `https://xavierlpro-coder.github.io/safehabits-fdroid/repo`
-- **Empreinte** : à renseigner après le premier `fdroid update` (affichée dans `repo/index-v1.json`
-  et par `fdroid update`).
+- **Empreinte (fingerprint)** : `67CFA1644E720ACB8968AD0B7F91DD24EF55F1666CB73E1BC26AEF7BE099BF70`
+
+(ou l'URL combinée `https://xavierlpro-coder.github.io/safehabits-fdroid/repo?fingerprint=67CFA1644E720ACB8968AD0B7F91DD24EF55F1666CB73E1BC26AEF7BE099BF70`)
 
 ## Mise à jour
 
