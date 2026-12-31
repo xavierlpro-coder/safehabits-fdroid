@@ -1,0 +1,17 @@
+AuthorName: Xavier Lerouvreur
+Categories:
+  - Time
+License: LicenseRef-All-Rights-Reserved
+CurrentVersionCode: 0
+IssueTracker: ''
+Name: SafeHabits
+SourceCode: ''
+Summary: Habitudes privées et tâches récurrentes du foyer
+Description: |-
+  SafeHabits aide à tenir ses habitudes, à prendre ou à réduire, et à partager
+  les tâches récurrentes d'un foyer. Les habitudes restent privées : seul leur
+  propriétaire les lit.
+
+  Les données sont synchronisées par Firebase et l'application dépend de Google
+  Play Services : elle ne fonctionne pas sur un appareil sans GMS.
+WebSite: ''
